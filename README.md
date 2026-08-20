@@ -2,10 +2,10 @@
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxlinkin.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/linkedin-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/linkedin-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/linkedin-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/linkedin-clone/#features)
 
-**MXLinkin** is a production-ready, white-label Linkedin clone: a complete social network with feeds, threads, DMs, and creator monetization — delivered with **100% source code ownership** in **6 working days**.
+**mxlinkin** is a production-ready, white-label Linkedin clone: a complete social network with feeds, threads, DMs, and creator monetization — delivered with **100% source code ownership** in **6 working days**.
 
 > 🐦 **See it running before you talk to anyone.** Live iOS, Android, web, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/linkedin-clone#demo). No sales call required.
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$6,699**, transparent on the [solution page](https://miracuves.com/linkedin-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$6,699**, transparent on the [solution page](https://miracuves.com/linkedin-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom social platforms run $80k–$400k and 5–9 months. A proven white-label 
 ## 📚 Resources
 
 - 📖 [Linkedin Clone — Full Solution Page](https://miracuves.com/linkedin-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Social Network App Cost in 2026?](https://miracuves.com/linkedin-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Linkedin Clone Script in 2026](https://miracuves.com/linkedin-clone/blog/) features, pricing & launch guide
-- 🧠 [Why Federated Networks Are the Future of Social](https://miracuves.com/linkedin-clone/blog/) ActivityPub & the open social graph
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/linkedin-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Social Network App Cost in 2026?](https://miracuves.com/linkedin-clone#features) pricing breakdown & what's included
+- 📝 [Best Linkedin Clone Script in 2026](https://miracuves.com/linkedin-clone#features) features, pricing & launch guide
+- 🧠 [Why Federated Networks Are the Future of Social](https://miracuves.com/linkedin-clone#features) ActivityPub & the open social graph
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/linkedin-clone#faq) every claim we make, verified
+- 💻 [Linkedin Clone — Technical Stack](https://miracuves.com/linkedin-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Linkedin Clone — How It Works / User Flow](https://miracuves.com/linkedin-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom social platforms run $80k–$400k and 5–9 months. A proven white-label 
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/linkedin-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/linkedin-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: linkedin clone, linkedin clone script, social network, microblogging, white label social, creator monetization, Flutter social app, Node.js social platform*
 
@@ -106,7 +108,7 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Linkedin Clone
-{MX_NAME}         MXLinkin
+{MX_NAME}         mxlinkin
 {CATEGORY}        Social Network & Microblogging Platform
 {DEMO_WEB}        mxlinkin.mimeld.com
 {PRICE}           $6,699
